@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+    <head>
+        <title>Buscador</title>
+        <link rel="stylesheet" type="text/css" href="estilos.css">      
+    </head>
+
+    <body>
+        <h1>Buscador de Películas & Series</h1>
+        <hr>
+        <hr>
+            <div class="contenedor">
+                Selecciona una opción:
+                <select id= "selector">
+                <option value="peliculas.json">Películas</option>
+                <option value="series.json">Series</option>
+                </select>
+            </div> 
+            
+            <div class="bloque">
+                <input type="text" id="input"/>
+                <button id="boton">Buscar</button>
+            </div>
+
+            <div class="bloque">
+                <ul id="listado">
+                </ul>
+        </div> 
+    </body>
+    <script src="scripts.js"></script>
+</html>
